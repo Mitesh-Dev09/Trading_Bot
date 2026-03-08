@@ -1,0 +1,42 @@
+2026-03-07 11:49:30,893 - INFO - Placing MARKET order: BTCUSDT BUY 0.001
+2026-03-07 11:49:32,216 - INFO - Market Order Response: {}
+2026-03-07 11:49:32,218 - ERROR - 'orderId'
+2026-03-07 11:53:48,915 - INFO - Placing MARKET order: BTCUSDT BUY 0.001
+2026-03-07 11:53:50,678 - ERROR - Market Order Error: APIError(code=-2014): API-key format invalid.
+2026-03-07 11:53:50,679 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-03-07 21:11:10,584 - INFO - Placing MARKET order: BTCUSDT BUY 0.001
+2026-03-07 21:11:11,036 - ERROR - Market Order Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-07 21:11:11,039 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 00:06:15,769 - INFO - Placing MARKET order: BTCUSDT BUY 0.001
+2026-03-08 00:06:16,402 - ERROR - Market Order Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 00:06:16,404 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 00:06:27,713 - INFO - Placing LIMIT order: BTCUSDT SELL 0.001 @ 65000.0
+2026-03-08 00:06:29,010 - ERROR - Limit Order Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 00:06:29,011 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 10:27:20,062 - INFO - Placing MARKET order: BTCUSDT BUY 0.001
+2026-03-08 10:27:20,665 - ERROR - Market Order Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 10:27:20,666 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 10:27:35,560 - INFO - Placing LIMIT order: BTCUSDT SELL 0.001 @ 65000.0
+2026-03-08 10:27:35,923 - ERROR - Limit Order Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 10:27:35,924 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 10:38:33,035 - INFO - Placing MARKET order: BTCUSDT BUY 0.001
+2026-03-08 10:38:33,648 - ERROR - Market Order Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 10:38:33,649 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 10:38:56,542 - INFO - Placing LIMIT order: BTCUSDT SELL 0.001 @ 65000.0
+2026-03-08 10:38:56,890 - ERROR - Limit Order Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 10:38:56,890 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-08 11:19:16,063 - INFO - Placing MARKET order: BTCUSDT BUY 0.001
+2026-03-08 11:19:17,179 - ERROR - Market Order Error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-08 11:19:17,187 - ERROR - APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-08 11:19:42,490 - INFO - Placing LIMIT order: BTCUSDT SELL 0.001 @ 65000.0
+2026-03-08 11:19:43,258 - ERROR - Limit Order Error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-08 11:19:43,259 - ERROR - APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-08 13:33:59,879 - INFO - Placing MARKET order: BTCUSDT BUY 0.001
+2026-03-08 13:34:00,677 - ERROR - Market Order Error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-08 13:34:00,679 - ERROR - APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-08 13:34:17,785 - INFO - Placing LIMIT order: BTCUSDT SELL 0.001 @ 65000.0
+2026-03-08 13:34:18,201 - ERROR - Limit Order Error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-08 13:34:18,202 - ERROR - APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-08 14:26:33,232 - INFO - Placing MARKET order: BTCUSDT BUY 0.001
+2026-03-08 14:26:35,833 - ERROR - Market Order Error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-08 14:26:35,835 - ERROR - APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
